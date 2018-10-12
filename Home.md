@@ -1,0 +1,1 @@
+The function of this program is to view & add customers/products to Jane's Clothing Store. The program can see what is in the store's database as well as edit information in it. All the information is saved in a local SQL Server and can be modified using the program.
